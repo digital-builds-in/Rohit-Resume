@@ -2,6 +2,8 @@
 
 A one page web resume for an entry level accounting candidate.
 
+**Live site:** https://digital-builds-in.github.io/Rohit-Resume/
+
 ![Rohit Prakash Sharma: Resume home screen](screenshot.png)
 
 ## What's inside
