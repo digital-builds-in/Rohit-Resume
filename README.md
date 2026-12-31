@@ -9,7 +9,7 @@ A one page web resume for an entry level accounting candidate.
 ## What's inside
 
 - Education, skills, certifications and experience
-- Resume download
+- A Download Resume button that opens the browser's print window, where you can save it as a PDF
 - Mobile and desktop layouts
 
 ## Privacy
